@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="データ分析ワークショップ 課題03。課題文とデータをMarkdown形式でコピーできます。">
+  <title>課題03｜ドリンクの材料</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/copy.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="site-header"><div class="header-inner"><p class="brand">データ分析ワークショップ</p><span class="stage-label">課題 03</span></div></header>
+  <main id="main-content">
+    <div class="hero"><p class="eyebrow">課題 03</p><h1><span class="title-phrase">ドリンクの材料</span></h1><p class="lead">いよいよ学園祭本番です。購入希望数のシナリオと予算をもとに、材料の仕入れ量を決めましょう。</p><a class="prompt-jump" href="#ai-prompt">課題文のコピー欄へ</a></div>
+    <section class="worksheet-section"><h2>本番の購入希望数</h2><p>追加の予約希望調査や過去の学園祭を参考に、次の3シナリオを置きました。<strong>各シナリオは1/3の確率で起きる</strong>とします。</p><p>購入希望数は、十分な在庫があれば現在の価格で実際に買う杯数です。</p><div class="table-wrap" role="region" aria-label="本番の購入希望数" tabindex="0"><table><caption>計画用の3シナリオ</caption><thead><tr><th scope="col">シナリオ</th><th scope="col">確率</th><th scope="col">A</th><th scope="col">B</th></tr></thead><tbody><tr><td>少なめ</td><td>1/3</td><td>80杯</td><td>120杯</td></tr><tr><td>標準</td><td>1/3</td><td>110杯</td><td>160杯</td></tr><tr><td>多め</td><td>1/3</td><td>140杯</td><td>200杯</td></tr></tbody></table></div><p class="table-help">表は横にスクロールできます。</p><p class="note">これは演習で採用する仮定です。最初の販売データから復元した需要ではありません。本番は試験販売と来場条件が異なるため、このシナリオで計画します。</p></section><section class="worksheet-section"><h2>本番の材料とレシピ</h2><div class="table-wrap" role="region" aria-label="材料の必要量と調達上限。横にスクロールできます" tabindex="0"><table><caption>1杯のレシピと、本番の調達上限</caption><thead><tr><th scope="col">材料</th><th scope="col">A 1杯</th><th scope="col">B 1杯</th><th scope="col">上限</th></tr></thead><tbody><tr><td>カップ</td><td>1個</td><td>1個</td><td>200個</td></tr><tr><td>炭酸水</td><td>200ml</td><td>100ml</td><td>30L</td></tr><tr><td>A専用シロップ</td><td>10ml</td><td>0</td><td>1.1L</td></tr><tr><td>B専用シロップ</td><td>0</td><td>10ml</td><td>1.3L</td></tr></tbody></table></div><p class="table-help">表は横にスクロールできます。</p></section><section class="worksheet-section"><h2>仕入れ予算と材料の単価</h2><p>仕入れ予算は21,000円です。表の購入単位と調達上限を守ってください。予算を使い切る必要はありません。</p><div class="table-wrap" role="region" aria-label="材料の購入単位と単価" tabindex="0"><table><caption>材料の購入単位と単価</caption><thead><tr><th scope="col">材料</th><th scope="col">購入単位</th><th scope="col">単価</th></tr></thead><tbody><tr><td>カップ</td><td>10個</td><td>200円</td></tr><tr><td>炭酸水</td><td>1L</td><td>200円</td></tr><tr><td>A専用シロップ</td><td>100ml</td><td>400円</td></tr><tr><td>B専用シロップ</td><td>100ml</td><td>600円</td></tr></tbody></table></div></section><section class="worksheet-section"><h2>仕入れと販売の条件</h2><ul><li>どのシナリオになるか分かる前に、材料を一度だけ仕入れます。当日の買い足しはできません。</li><li>本番は作り置きせず、当日の注文希望をまとめて確認してから作ります。作る数はシナリオごとに変えられます。</li><li>カップと炭酸水はA・Bで共通です。仕入れ時点でA用・B用に分ける必要はありません。</li><li>A・Bの販売数は0以上の整数で、購入希望数と仕入れた材料の範囲内に収めます。作った分はすべて販売します。</li><li>欲しい商品を買えなかった人は、もう一方の商品には変更しません。</li></ul></section><section class="worksheet-section"><h2>決めてみましょう</h2><p><strong>予算内で販売杯数の期待値が最大になるように、各材料の仕入れ量</strong>を決めてください。</p><p>仕入れ代の合計、各シナリオのA・Bの販売杯数、合計販売杯数の期待値を示しましょう。今回は3シナリオが同じ確率なので、期待値は3つの結果の平均です。</p></section><section class="worksheet-section"><h2>解答</h2><ul><li>どんな理由で、その値を出しましたか。</li></ul></section>
+    <section class="copy-section" id="ai-prompt" aria-labelledby="prompt-heading">
+      <h2 id="prompt-heading">課題文・データのコピー</h2>
+      <p>この課題の文章とデータを、Markdown形式でまとめています。</p>
+      <div class="copy-actions"><button class="copy-button" id="copy-markdown" type="button" hidden>Markdownをコピー</button><button class="select-button" id="select-markdown" type="button" hidden>全文を選択</button></div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <label class="prompt-label" for="ai-markdown">コピーする内容（Markdown）</label>
+      <textarea class="prompt-text" id="ai-markdown" readonly spellcheck="false" wrap="soft" aria-describedby="copy-help"># ドリンクの材料
+
+本番の購入希望数について、追加の予約希望調査や過去の学園祭を参考に、次の3つの計画用シナリオを置きました。元の販売記録だけから推定した需要ではなく、この演習で採用する仮定です。
+各シナリオが起きる確率は1/3です。購入希望数は、在庫が十分にあれば、現在の販売価格で実際に購入する杯数です。本番は試験販売と来場条件が違うため、本番の計画にはこのシナリオを使います。
+
+## 購入希望数のシナリオ
+
+| シナリオ | 確率 | Aの購入希望数 | Bの購入希望数 |
+| --- | --- | --- | --- |
+| 少なめ | 1/3 | 80杯 | 120杯 |
+| 標準 | 1/3 | 110杯 | 160杯 |
+| 多め | 1/3 | 140杯 | 200杯 |
+
+## 本番の材料とレシピ
+
+| 材料 | A 1杯に必要 | B 1杯に必要 | 本番の調達上限 |
+| --- | --- | --- | --- |
+| カップ | 1個 | 1個 | 200個 |
+| 炭酸水 | 200ml | 100ml | 30L |
+| A専用シロップ | 10ml | 0 | 1.1L |
+| B専用シロップ | 0 | 10ml | 1.3L |
+
+## 材料の購入単位と単価
+
+| 材料 | 購入単位 | 単価 |
+| --- | --- | --- |
+| カップ | 10個 | 200円 |
+| 炭酸水 | 1L | 200円 |
+| A専用シロップ | 100ml | 400円 |
+| B専用シロップ | 100ml | 600円 |
+
+## 条件
+
+- 仕入れ予算は21,000円です。表の購入単位と調達上限を守ってください。予算を使い切る必要はありません。
+- どのシナリオになるか分かる前に、材料を一度だけ仕入れます。当日の買い足しはできません。
+- 本番は作り置きせず、当日の注文希望をまとめて確認してから作ります。作る数はシナリオごとに変えられます。
+- カップと炭酸水はA・Bで共通です。仕入れ時点でA用・B用に分ける必要はありません。
+- A・Bの販売数は0以上の整数で、購入希望数と仕入れた材料の範囲内に収めます。作った分はすべて販売します。
+- 欲しい商品を買えなかった人は、もう一方の商品には変更しません。
+
+## 依頼
+
+予算内で販売杯数の期待値が最大になるように、各材料の仕入れ量を決めてください。
+仕入れ代の合計、各シナリオのA・Bの販売杯数、合計販売杯数の期待値を示してください。今回は3つが同じ確率なので、期待値は3つの結果の平均です。
+
+どんな理由で、その値を出しましたか。
+</textarea>
+      <p class="note" id="copy-help">コピーできないときは「全文を選択」を押して、文章をコピーしてください。</p>
+      <noscript><p>文章欄を選択して、全文を手動でコピーしてください。</p></noscript>
+    </section>
+    <p class="next-instruction">次の課題は、講師の案内を待ってください。</p>
+  </main>
+  <footer class="site-footer"><p>この課題の数値・設定は、学習用の架空のものです。</p></footer>
+</body>
+</html>

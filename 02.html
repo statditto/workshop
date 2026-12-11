@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="データ分析ワークショップ 課題02。課題文とデータをMarkdown形式でコピーできます。">
+  <title>課題02｜何の予測でしたか？</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/copy.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="site-header"><div class="header-inner"><p class="brand">データ分析ワークショップ</p><span class="stage-label">課題 02</span></div></header>
+  <main id="main-content">
+    <div class="hero"><p class="eyebrow">課題 02</p><h1><span class="title-phrase">何の予測でしたか？</span></h1><a class="prompt-jump" href="#ai-prompt">課題文のコピー欄へ</a></div>
+    <section class="worksheet-section"><h2>追加情報</h2><p>A・Bは、学園祭に向けて試験販売した<strong>2種類のドリンク</strong>でした。営業時間は毎回12:00〜14:00です。</p><ul><li>用意する数は担当者が経験で決めていました。次回は配分を変えられます。</li><li>営業中の補充・値引き・無料配布や、会計の漏れはありません。</li><li>完売後にも購入希望者はいましたが、人数は記録していません。</li><li>この演習では、売り切れた商品から別の商品への変更は起きなかったものとします。</li></ul></section><section class="worksheet-section"><h2>準備と販売の記録</h2><div class="table-wrap" role="region" aria-label="販売数と準備数の記録。横にスクロールできます" tabindex="0"><table><caption>過去12回の記録（数量の単位：杯）</caption><thead><tr><th scope="col">回</th><th scope="col">A準備</th><th scope="col">A販売</th><th scope="col">A残り</th><th scope="col">B準備</th><th scope="col">B販売</th><th scope="col">B残り</th><th scope="col">B完売時刻</th></tr></thead><tbody><tr><td>1</td><td>148</td><td>112</td><td>36</td><td>52</td><td>52</td><td>0</td><td>12:24</td></tr><tr><td>2</td><td>133</td><td>105</td><td>28</td><td>67</td><td>67</td><td>0</td><td>12:42</td></tr><tr><td>3</td><td>154</td><td>118</td><td>36</td><td>46</td><td>46</td><td>0</td><td>12:18</td></tr><tr><td>4</td><td>139</td><td>109</td><td>30</td><td>61</td><td>61</td><td>0</td><td>12:36</td></tr><tr><td>5</td><td>151</td><td>115</td><td>36</td><td>49</td><td>49</td><td>0</td><td>12:21</td></tr><tr><td>6</td><td>129</td><td>108</td><td>21</td><td>71</td><td>71</td><td>0</td><td>12:49</td></tr><tr><td>7</td><td>145</td><td>120</td><td>25</td><td>55</td><td>55</td><td>0</td><td>12:27</td></tr><tr><td>8</td><td>136</td><td>111</td><td>25</td><td>64</td><td>64</td><td>0</td><td>12:39</td></tr><tr><td>9</td><td>157</td><td>116</td><td>41</td><td>43</td><td>43</td><td>0</td><td>12:15</td></tr><tr><td>10</td><td>131</td><td>106</td><td>25</td><td>69</td><td>69</td><td>0</td><td>12:46</td></tr><tr><td>11</td><td>142</td><td>114</td><td>28</td><td>58</td><td>58</td><td>0</td><td>12:31</td></tr><tr><td>12</td><td>138</td><td>110</td><td>28</td><td>62</td><td>62</td><td>0</td><td>12:34</td></tr></tbody></table></div><p class="table-help">表は横にスクロールできます。</p><p class="note">「残り」は閉店時の数量です。Aは全12回とも完売していません。</p></section><section class="worksheet-section"><h2>解答</h2><p>追加情報をもとに、予測し直してみましょう。</p><ul><li>どんな理由で、その値を出しましたか。</li></ul></section>
+    <section class="copy-section" id="ai-prompt" aria-labelledby="prompt-heading">
+      <h2 id="prompt-heading">課題文・データのコピー</h2>
+      <p>この課題の文章とデータを、Markdown形式でまとめています。</p>
+      <div class="copy-actions"><button class="copy-button" id="copy-markdown" type="button" hidden>Markdownをコピー</button><button class="select-button" id="select-markdown" type="button" hidden>全文を選択</button></div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <label class="prompt-label" for="ai-markdown">コピーする内容（Markdown）</label>
+      <textarea class="prompt-text" id="ai-markdown" readonly spellcheck="false" wrap="soft" aria-describedby="copy-help"># 追加情報
+
+A・Bは、学園祭に向けて学生チームが試験販売した2種類のドリンクでした。各回の営業時間は12:00〜14:00です。
+
+- 準備数は担当者が経験で決めていました。商品ごとの準備上限はなく、次回は配分を変更できます。
+- 当日の補充、値引き、無料配布、会計記録の漏れはありません。
+- 完売後にも購入を希望する人はいましたが、人数は数えていません。
+- この演習では、完売した商品から別の商品への代替購入は起きていないものとします。
+
+## 販売と準備の記録
+
+準備・販売・残りの単位は杯です。残りは閉店時の数量です。Aは全12回とも完売していません。
+
+| 回 | A準備 | A販売 | A残り | B準備 | B販売 | B残り | B完売時刻 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 148 | 112 | 36 | 52 | 52 | 0 | 12:24 |
+| 2 | 133 | 105 | 28 | 67 | 67 | 0 | 12:42 |
+| 3 | 154 | 118 | 36 | 46 | 46 | 0 | 12:18 |
+| 4 | 139 | 109 | 30 | 61 | 61 | 0 | 12:36 |
+| 5 | 151 | 115 | 36 | 49 | 49 | 0 | 12:21 |
+| 6 | 129 | 108 | 21 | 71 | 71 | 0 | 12:49 |
+| 7 | 145 | 120 | 25 | 55 | 55 | 0 | 12:27 |
+| 8 | 136 | 111 | 25 | 64 | 64 | 0 | 12:39 |
+| 9 | 157 | 116 | 41 | 43 | 43 | 0 | 12:15 |
+| 10 | 131 | 106 | 25 | 69 | 69 | 0 | 12:46 |
+| 11 | 142 | 114 | 28 | 58 | 58 | 0 | 12:31 |
+| 12 | 138 | 110 | 28 | 62 | 62 | 0 | 12:34 |
+
+## 依頼
+
+追加情報をもとに、予測し直してみましょう。
+
+どんな理由で、その値を出しましたか。
+</textarea>
+      <p class="note" id="copy-help">コピーできないときは「全文を選択」を押して、文章をコピーしてください。</p>
+      <noscript><p>文章欄を選択して、全文を手動でコピーしてください。</p></noscript>
+    </section>
+    <p class="next-instruction">次の課題は、講師の案内を待ってください。</p>
+  </main>
+  <footer class="site-footer"><p>この課題の数値・設定は、学習用の架空のものです。</p></footer>
+</body>
+</html>
